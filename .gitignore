@@ -1,0 +1,80 @@
+# ------------------------------
+# Python cache
+# ------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ------------------------------
+# Virtual Environment
+# ------------------------------
+venv/
+env/
+ENV/
+.venv/
+myvenv/
+
+# ------------------------------
+# Jupyter Notebook
+# ------------------------------
+.ipynb_checkpoints/
+
+# ------------------------------
+# System files
+# ------------------------------
+.DS_Store
+Thumbs.db
+
+# ------------------------------
+# Logs
+# ------------------------------
+*.log
+
+# ------------------------------
+# Model files (optional)
+# If models are large, ignore them
+# Remove this if you WANT to push .pkl files
+# ------------------------------
+# *.pkl
+# *.joblib
+
+# ------------------------------
+# Audio / Dataset (optional)
+# Ignore if dataset is large
+# ------------------------------
+# data/
+# dataset/
+# *.wav
+
+# ------------------------------
+# Flask cache
+# ------------------------------
+instance/
+.webassets-cache
+
+# ------------------------------
+# IDE / Editor
+# ------------------------------
+.vscode/
+.idea/
+
+# ------------------------------
+# Python environment files
+# ------------------------------
+.python-version
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ------------------------------
+# Coverage / Testing
+# ------------------------------
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ------------------------------
+# Build files
+# ------------------------------
+build/
+dist/
+*.egg-info/
